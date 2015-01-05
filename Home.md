@@ -1,1 +1,1 @@
-Welcome to the dcn wiki!
+Welcome to the Domocontrol wiki!
