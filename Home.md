@@ -24,17 +24,16 @@ espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e 
 * Entrare nella directory dcn `cd dcn` e lanciare DomoControl New con `python web.py`
 ### Importare l'IP statico
 * Editare il file `sudo nano /etc/network/interface`, commentare le righe 
-`#iface eth0 inet dhcp`
-`#iface default inet dhcp`
+    `#iface eth0 inet dhcp`
+    `#iface default inet dhcp`
 e alla fine aggiungere  le righe:
-`
-auto eth0
-iface eth0 inet static
-      address 192.168.1.248 #inserire il numero IP desiderato
-      netmask 255.255.255.0
-      gateway 192.168.1.1 #inserire il gatway desiderato
-`
-
+    `
+    auto eth0
+    iface eth0 inet static
+        address 192.168.1.248 #inserire il numero IP desiderato
+        netmask 255.255.255.0
+        gateway 192.168.1.1 #inserire il gatway desiderato
+   `
 
 ## Menu Principale
 
