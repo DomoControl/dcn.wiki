@@ -20,6 +20,7 @@ espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e 
     fare l'update all'ultima versione
     uscire dal tool tramite l'opzione `Exit`
 * Modificare `sudo nano /etc/modules` e aggiungere la riga `i2c-dev`
+* Modificare il file `sudo nano /etc/modprobe.d/raspi-blacklist.conf` e commentare la riga `#blacklist i2c-bcm2708`
 * Scaricare da github il software Domocontrol New tramite il comando `git clone https://github.com/DomoControl/dcn.git`
 * Installare `pip` tramite `sudo apt-get install python-pip`
 * Installare il server web `Flask` tramite `sudo pip install Flask`
