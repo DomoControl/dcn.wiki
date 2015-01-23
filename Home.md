@@ -1,13 +1,18 @@
 # Documentazione DomoControl v.2
 
-## Installazione
-DomoControl v.2 richiede:
-* Raspberry PI
-* Una o più schede con più ingressi e uscite per controllare i dispositivi della casa
+## Requisiti necessari
+* Raspberry PI qualsiasi versione
+* Una o più schede con più ingressi e uscite per il controllo dei dispositivi
 * Linguaggio Python
 * Framework Flask con relativi moduli
 * Database SQlite per memorizzare le informazioni
 * In un secondo momento, più schede I/O remote con Arduino collegate al Raspberry tramite RS485
+
+## Installazione
+* Scaricare il sistema operativo Raspbian da http://www.raspberrypi.org/downloads/
+* Installare l'imagine scaricata in una sdcard. Da linux:
+** sudo dd if=file_imagine.img  of=/dev/sdb1 (sdb = cambiare e mettere il device appropriato)
+** oppure installare il programma imagewriter che potete trovare a questo indirizzo: http://www.ubuntuupdates.org/package/mint_upstream/olivia/upstream/base/usb-imagewriter
 
 ## Menu Principale
 
