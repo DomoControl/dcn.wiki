@@ -15,7 +15,10 @@
 * Dopo circa 40 secondi verificare il numero IP che è stato assegnato a Raspberry PI e connettersi in ssh `ssh pi@numero_ip` e alla richiesta della password digitare `raspberri`
 * Loggarsi com root `sudo su -` e apparirà il tool di configurazione di Raspberry PI. Tramite il tool
 espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e la localizzazione.
-* Su Opzioni Avanzate, fare l'update e uscire dal tool tramite l'opzione `Exit`
+* Su Opzioni Avanzate:
+    abilitare i2c kernel module
+    fare l'update all'ultima versione
+    uscire dal tool tramite l'opzione `Exit`
 * Scaricare da github il software Domocontrol New tramite il comando `git clone https://github.com/DomoControl/dcn.git`
 * Installare `pip` tramite `sudo apt-get install python-pip`
 * Installare il server web `Flask` tramite `sudo pip install Flask`
