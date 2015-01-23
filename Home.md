@@ -19,10 +19,9 @@ espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e 
 * Scaricare da github il software Domocontrol New tramite il comando `git clone https://github.com/DomoControl/dcn.git`
 * Installare `pip` tramite `sudo apt-get install python-pip`
 * Installare il server web `Flask` tramite `sudo pip install Flask`
-* Installare il server web `Flask` tramite `sudo pip install Flask`
-
-
-
+* Installare `sudo pip install flask.ext.babel`
+* Installare il server web `Flask` tramite `sudo apt-get install python-smbus`
+* Entrare nella directory dcn `cd dcn` e lanciare DomoControl New con `python web.py`
 
 ## Menu Principale
 
