@@ -10,9 +10,8 @@
 
 ## Installazione
 * Scaricare il sistema operativo Raspbian da http://www.raspberrypi.org/downloads/
-* Installare l'imagine scaricata in una sdcard. Da linux:
-* * sudo dd if=file_imagine.img  of=/dev/sdb1 (sdb = cambiare e mettere il device appropriato)
-* * oppure installare il programma imagewriter che potete trovare a questo indirizzo: http://www.ubuntuupdates.org/package/mint_upstream/olivia/upstream/base/usb-imagewriter
+* Installare l'imagine scaricata in una sdcard tramite `gnome-disks` che ho trovato molto semplice
+ 
 
 ## Menu Principale
 
