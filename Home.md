@@ -21,6 +21,7 @@ espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e 
 * Installare il server web `Flask` tramite `sudo pip install Flask`
 * Installare `sudo pip install flask.ext.babel`
 * Installare il server web `Flask` tramite `sudo apt-get install python-smbus`
+* Aggiungere l'utente `pi` al gruppo `i2c` con il comando: `sudo usermod -a -G i2c pi` e riavviare Raspberry PI
 * Entrare nella directory dcn `cd dcn` e lanciare DomoControl New con `python web.py`
 ### Importare l'IP statico
 * Editare il file `sudo nano /etc/network/interface`, commentare le righe 
