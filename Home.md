@@ -24,6 +24,8 @@ espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e 
 * Scaricare da github il software Domocontrol New tramite il comando `git clone https://github.com/DomoControl/dcn.git`
 * Installare `pip` tramite `sudo apt-get install python-pip`
 * Installare il server web `Flask` tramite `sudo pip install Flask`
+* Installare `bootstrap` tramite `sudo pip install Flask-bootstrap`
+* Installare `wtf` tramite `sudo pip install flask-wtf`
 * Installare `sudo pip install flask.ext.babel`
 * Installare il server web `Flask` tramite `sudo apt-get install python-smbus`
 * Aggiungere l'utente `pi` al gruppo `i2c` con il comando: `sudo usermod -a -G i2c pi` e riavviare Raspberry PI
