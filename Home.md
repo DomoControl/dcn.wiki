@@ -43,10 +43,10 @@ e alla fine aggiungere  le righe:
 `gateway 192.168.1.1 #inserire il gatway desiderato`
 
 Il file completo `/etc/network/interface` dovrebbe essere:
-`auto lo`
-`iface lo inet loopback`
-`allow-hotplug wlan0`
-`iface wlan0 inet manual`
+`auto lo`  
+`iface lo inet loopback`  
+`allow-hotplug wlan0`\n
+`iface wlan0 inet manual`\n
 `wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf`
 `auto eth0`
 `iface eth0 inet static`
