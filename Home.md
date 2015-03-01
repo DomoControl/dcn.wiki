@@ -43,8 +43,7 @@ e alla fine aggiungere  le righe:
         gateway 192.168.1.1 #inserire il gatway desiderato
    `
 Il file completo `/etc/network/interface` dovrebbe essere:
-`
-auto lo
+`auto lo
 iface lo inet loopback
 #iface eth0 inet dhcp
 
@@ -56,8 +55,7 @@ auto eth0
 iface eth0 inet static
       address 192.168.1.248
       netmask 255.255.255.0
-      gateway 192.168.1.1
-`
+      gateway 192.168.1.1`
 
 ## Menu Principale
 
