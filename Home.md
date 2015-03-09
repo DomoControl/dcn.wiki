@@ -25,7 +25,6 @@ espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e 
 * Installare `pip` tramite `sudo apt-get install python-pip`
 * Installare il server web `Flask` tramite `sudo pip install Flask`
 * Installare `bootstrap` tramite `sudo pip install Flask-bootstrap`
-* Installare `wtf` tramite `sudo pip install flask-wtf`
 * Installare `sudo pip install flask-babel`
 * Installare il modulo che gestisce il bus `I2C` tramite `sudo apt-get install python-smbus`
 * Aggiungere l'utente `pi` al gruppo `i2c` con il comando: `sudo usermod -a -G i2c pi` e riavviare Raspberry PI
