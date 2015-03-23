@@ -8,10 +8,12 @@
 `--username your_username`  
 `--password your_password`  
 `--update_period 360`  
-`--forced_update_period 14400`  
-`--dyndns_system default@no-ip.com`  
+`--forced_update_period 14400`   
 `--alias your_domain.ddns.net`  
 `--background`  
 `--log_file /var/log/inadyn.log`  
+
+* Rename file `inadyn` in `inadyn.conf`
+
 * To start `inadyn` at bootup, `crontab -e` and add:  
 `@reboot sudo inadyn`
