@@ -16,4 +16,4 @@
 * Rename file `inadyn` in `inadyn.conf`
 
 * To start `inadyn` at bootup, `crontab -e` and add:  
-`@reboot sudo inadyn`
+`@reboot sudo /usr/sbin/inadyn`
