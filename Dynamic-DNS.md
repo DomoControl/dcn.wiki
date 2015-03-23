@@ -9,7 +9,8 @@
 `--password your_password`  
 `--update_period 360`  
 `--forced_update_period 14400`   
-`--alias your_domain.ddns.net`  
+`--alias your_domain.ddns.net` 
+`--dyndns_system default@no-ip.com` 
 `--background`  
 `--log_file /var/log/inadyn.log`  
 
