@@ -15,4 +15,4 @@
 `--log_file /var/log/inadyn.log`  
 
 * To start `inadyn` at bootup, `crontab -e` and add:  
-`@reboot sudo /usr/sbin/inadyn`
+`@reboot sudo /usr/sbin/inadyn &`
