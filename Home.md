@@ -19,18 +19,19 @@ espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e 
     abilitare i2c kernel module e selezionare che il modulo venga caricato di default (A7 I2C)
     fare l'update all'ultima versione (menu: A0 Update)
     uscire dal tool tramite l'opzione `Finish`
+* Riavviare Raspberry con il comando `sudo reboot`; dopo circa 40 secondi riconnetersi in ssh (vedi sopra)
 * Modificare `sudo nano /etc/modules` e aggiungere la riga `i2c-dev`
-* Modificare il file `sudo nano /etc/modprobe.d/raspi-blacklist.conf` e commentare la riga `#blacklist i2c-bcm2708`
+* Modificare il file `sudo nano /etc/modprobe.d/raspi-blacklist.conf` e commentare la riga `#blacklist i2c-bcm2708` se esistente
 * Scaricare da github il software Domocontrol New tramite il comando `git clone https://github.com/DomoControl/dcn.git`
 * Installare `pip` tramite `sudo apt-get install python-pip`
 * Installare il server web `Flask` tramite `sudo pip install Flask`
 * Installare `bootstrap` tramite `sudo pip install Flask-bootstrap`
 * Installare `sudo pip install flask-babel`
 * Installare il modulo che gestisce il bus `I2C` tramite `sudo apt-get install python-smbus`
-* Aggiungere l'utente `pi` al gruppo `i2c` con il comando: `sudo usermod -a -G i2c pi` e riavviare Raspberry PI
+* Aggiungere l'utente `pi` al gruppo `i2c` con il comando: `sudo usermod -a -G i2c pi` e riavviare Raspberry PI `sudo reboot` e riconnettersi in ssh (vedi sopra)
 * Entrare nella directory dcn `cd dcn` e lanciare DomoControl New con `python web.py`. Per far partire lo script all'avvio di raspberry, digitare `crontab -e` e aggiungere la riga `@reboot python /home/pi/dcn/web.py`. 
 ### Importare l'IP statico
-* Editare il file `sudo nano /etc/network/interface`, commentare le righe 
+* Editare il file `sudo nano /etc/network/interfaces`, commentare le righe 
     `#iface eth0 inet dhcp`
     `#iface default inet dhcp`
 e alla fine aggiungere  le righe:
