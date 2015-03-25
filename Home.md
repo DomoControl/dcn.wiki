@@ -16,9 +16,9 @@
 * Loggarsi com root `sudo su -` e apparirà il tool di configurazione di Raspberry PI. Se non dovesse avviarsi il tools di configurazione, digitare `raspi-config`. Tramite il tool
 espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e la localizzazione.
 * Su Opzioni Avanzate:
-    abilitare i2c kernel module
-    fare l'update all'ultima versione
-    uscire dal tool tramite l'opzione `Exit`
+    abilitare i2c kernel module e selezionare che il modulo venga caricato di default (A7 I2C)
+    fare l'update all'ultima versione (menu: A0 Update)
+    uscire dal tool tramite l'opzione `Finish`
 * Modificare `sudo nano /etc/modules` e aggiungere la riga `i2c-dev`
 * Modificare il file `sudo nano /etc/modprobe.d/raspi-blacklist.conf` e commentare la riga `#blacklist i2c-bcm2708`
 * Scaricare da github il software Domocontrol New tramite il comando `git clone https://github.com/DomoControl/dcn.git`
