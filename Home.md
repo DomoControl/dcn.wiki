@@ -12,8 +12,8 @@
 * Scaricare il sistema operativo Raspbian da http://www.raspberrypi.org/downloads/
 * Installare l'imagine scaricata in una sdcard tramite `gnome-disks` che ho trovato molto semplice
 * Inserire la SD appena creata su Raspberry PI, collegare il cavo di rete al router e dare alimentazione
-* Dopo circa 40 secondi verificare il numero IP che è stato assegnato a Raspberry PI e connettersi in ssh --
-```ssh pi@numero_ip```--
+* Dopo circa 40 secondi verificare il numero IP che è stato assegnato a Raspberry PI e connettersi in ssh <br />
+```ssh pi@numero_ip```<br />
  e alla richiesta della password digitare `raspberry`
 * Loggarsi com root `sudo su -` e apparirà il tool di configurazione di Raspberry PI. Se non dovesse avviarsi il tools di configurazione, digitare `raspi-config`. Tramite il tool
 espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e la localizzazione.
