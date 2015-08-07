@@ -30,6 +30,7 @@ espandere il Filesystem, cambiare eventualmente la password dell'untente `pi` e 
 * Installare `bootstrap` tramite `sudo pip install Flask-bootstrap`
 * Installare `sudo pip install flask-babel`
 * Installare `sudo pip install gevent`
+* Installare `sudo pip install flask-socketio`
 * Installare il modulo che gestisce il bus `I2C` tramite `sudo apt-get install python-smbus`
 * Aggiungere l'utente `pi` al gruppo `i2c` con il comando: `sudo usermod -a -G i2c pi` e riavviare Raspberry PI `sudo reboot` e riconnettersi in ssh (vedi sopra)
 * Entrare nella directory dcn `cd dcn` e lanciare DomoControl New con `python web.py`. Per far partire lo script all'avvio di raspberry, digitare `crontab -e` e aggiungere la riga `@reboot bash /home/pi/dcn/start.sh &`  
